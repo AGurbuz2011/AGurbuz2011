@@ -1,30 +1,30 @@
-# Arda Gürbüz
+# 👋 Arda Gürbüz
 
-10. sınıf öğrencisiyim ve yazılım geliştirme ile ilgileniyorum.  
-Odak alanım; backend geliştirme, sistem tasarımı ve ölçeklenebilir yazılım mimarileri.
+🎓 10. sınıf öğrencisiyim ve yazılım geliştirme ile ilgileniyorum.  
+💻 Backend, sistem tasarımı ve ölçeklenebilir yazılım mimarileri üzerine çalışıyorum.
 
-Yazılıma yaklaşımım yalnızca kod yazmak değil; problemi doğru tanımlamak,  
-sürdürülebilir ve uzun vadede geliştirilebilir çözümler üretmektir.
+Kod yazmayı sadece bir çıktı üretmek olarak değil;  
+🧠 problemi analiz etmek, 🏗️ doğru mimariyi kurmak ve 🔁 sürdürülebilir sistemler geliştirmek olarak görüyorum.
 
-## İlgi Alanlarım
-- Backend geliştirme
-- Yazılım ve sistem mimarisi
-- SaaS altyapıları
-- Veri ve AI destekli sistemler
+## 🎯 İlgi Alanlarım
+- ⚙️ Backend geliştirme
+- 🏛️ Yazılım & sistem mimarisi
+- ☁️ SaaS altyapıları
+- 📊 Veri ve 🤖 AI destekli sistemler
 
-## Teknik Yetkinlikler
-- **Backend:** C#, ASP.NET Core
-- **Veritabanı:** PostgreSQL
-- **Altyapı:** Docker, temel Linux, container yapıları
-- **Frontend:** React, React Native
-- **Diğer:** Python, REST API tasarımı
+## 🧰 Teknik Yetkinlikler
+- 🧩 **Backend:** C#, ASP.NET Core  
+- 🗄️ **Veritabanı:** PostgreSQL  
+- 🐳 **Altyapı:** Docker, temel Linux, container mimarileri  
+- 🎨 **Frontend:** React, React Native  
+- 🐍 **Diğer:** Python, REST API tasarımı
 
-## Çalışma Prensiplerim
-- Temiz ve okunabilir kod
-- Net sorumluluklara ayrılmış mimari
-- Ölçeklenebilirlik ve bakım kolaylığı
-- Sürekli öğrenme ve geliştirme
+## 📐 Çalışma Prensiplerim
+- ✨ Temiz ve okunabilir kod
+- 🧱 Net sorumluluklara ayrılmış mimari
+- 📈 Ölçeklenebilirlik ve bakım kolaylığı
+- 🔄 Sürekli öğrenme ve geliştirme
 
-## Hedef
-Öğrencilik dönemimde sağlam teknik temeller oluşturmak;  
-ileride gerçek kullanıcıları olan, yüksek kaliteli yazılım ürünleri geliştirmek.
+## 🚀 Hedef
+🎓 Öğrencilik dönemimde güçlü teknik temeller oluşturmak,  
+🔧 uzun vadede gerçek kullanıcıları olan, değer üreten yazılım ürünleri geliştirmek.
