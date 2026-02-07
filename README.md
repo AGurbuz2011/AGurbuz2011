@@ -1,16 +1,30 @@
-## Hi there 👋
+# Arda Gürbüz
 
-<!--
-**AGurbuz2011/AGurbuz2011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+10. sınıf öğrencisiyim ve yazılım geliştirme ile ilgileniyorum.  
+Odak alanım; backend geliştirme, sistem tasarımı ve ölçeklenebilir yazılım mimarileri.
 
-Here are some ideas to get you started:
+Yazılıma yaklaşımım yalnızca kod yazmak değil; problemi doğru tanımlamak,  
+sürdürülebilir ve uzun vadede geliştirilebilir çözümler üretmektir.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## İlgi Alanlarım
+- Backend geliştirme
+- Yazılım ve sistem mimarisi
+- SaaS altyapıları
+- Veri ve AI destekli sistemler
+
+## Teknik Yetkinlikler
+- **Backend:** C#, ASP.NET Core
+- **Veritabanı:** PostgreSQL
+- **Altyapı:** Docker, temel Linux, container yapıları
+- **Frontend:** React, React Native
+- **Diğer:** Python, REST API tasarımı
+
+## Çalışma Prensiplerim
+- Temiz ve okunabilir kod
+- Net sorumluluklara ayrılmış mimari
+- Ölçeklenebilirlik ve bakım kolaylığı
+- Sürekli öğrenme ve geliştirme
+
+## Hedef
+Öğrencilik dönemimde sağlam teknik temeller oluşturmak;  
+ileride gerçek kullanıcıları olan, yüksek kaliteli yazılım ürünleri geliştirmek.
