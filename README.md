@@ -13,11 +13,11 @@ Kod yazmayı sadece bir çıktı üretmek olarak değil;
 - 📊 Veri ve 🤖 AI destekli sistemler
 
 ## 🧰 Teknik Yetkinlikler
-- 🧩 **Backend:** C#, ASP.NET Core  
+- 🧩 **Backend:** Python 
 - 🗄️ **Veritabanı:** PostgreSQL  
 - 🐳 **Altyapı:** Docker, temel Linux, container mimarileri  
 - 🎨 **Frontend:** React, React Native  
-- 🐍 **Diğer:** Python, REST API tasarımı
+- 🐍 **Diğer:**  REST API tasarımı
 
 ## 📐 Çalışma Prensiplerim
 - ✨ Temiz ve okunabilir kod
