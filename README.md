@@ -13,11 +13,9 @@ Kod yazmayı sadece bir çıktı üretmek olarak değil;
 - 📊 Veri ve 🤖 AI destekli sistemler
 
 ## 🧰 Teknik Yetkinlikler
-- 🧩 **Backend:** Python 
-- 🗄️ **Veritabanı:** PostgreSQL  
+- 🗄️ **Veritabanı:** asyncstorage, mmkv 
 - 🐳 **Altyapı:** Docker, temel Linux, container mimarileri  
 - 🎨 **Frontend:** React, React Native  
-- 🐍 **Diğer:**  REST API tasarımı
 
 ## 📐 Çalışma Prensiplerim
 - ✨ Temiz ve okunabilir kod
