@@ -1,4 +1,4 @@
-👋 Merhaba, ben Arda Gürbüz
+# 👋 Merhaba, ben Arda Gürbüz
 
 🎓 Öğrenci & Yazılım Geliştirici
 
@@ -34,7 +34,8 @@ Web & Mobil
 - React
 - React Native
 - Vite
-- Tailwind CSS
+- Zustand
+- i18n
 
 Veri & Depolama
 
