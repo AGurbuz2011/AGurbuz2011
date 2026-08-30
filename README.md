@@ -68,7 +68,7 @@ Birikim Hedefim, kişisel birikimlerini ve finansal hedeflerini takip etmeyi kol
 
 Uygulamanın geliştirme, mimari, veri yönetimi, yayınlama ve sürekli geliştirme süreçlerini kendim yürütüyorum.
 
-📲 Google Play: "Birikim Hedefim" (https://play.google.com/store/apps/details?id=com.birikimhedefim)
+📲 Google Play: [Birikim Hedefim](https://play.google.com/store/apps/details?id=com.birikimhedefim)
 
 ---
 
