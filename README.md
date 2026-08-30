@@ -1,28 +1,97 @@
-# 👋 Arda Gürbüz
+👋 Merhaba, ben Arda Gürbüz
 
-🎓 10. sınıf öğrencisiyim ve yazılım geliştirme ile ilgileniyorum.  
-💻 Backend, sistem tasarımı ve ölçeklenebilir yazılım mimarileri üzerine çalışıyorum.
+🎓 Öğrenci & Yazılım Geliştirici
 
-Kod yazmayı sadece bir çıktı üretmek olarak değil;  
-🧠 problemi analiz etmek, 🏗️ doğru mimariyi kurmak ve 🔁 sürdürülebilir sistemler geliştirmek olarak görüyorum.
+💻 Backend geliştirme, sistem tasarımı ve yazılım mimarileri üzerine çalışan bir geliştiriciyim.
 
-## 🎯 İlgi Alanlarım
-- ⚙️ Backend geliştirme
-- 🏛️ Yazılım & sistem mimarisi
-- ☁️ SaaS altyapıları
-- 📊 Veri ve 🤖 AI destekli sistemler
+Yazılım geliştirmeyi yalnızca kod yazıp bir çıktı üretmek olarak değil; problemi doğru analiz etmek, uygun mimariyi tasarlamak ve sürdürülebilir sistemler geliştirmek olarak görüyorum.
 
-## 🧰 Teknik Yetkinlikler
-- 🗄️ **Veritabanı:** asyncstorage, mmkv 
-- 🐳 **Altyapı:** Docker, temel Linux, container mimarileri  
-- 🎨 **Frontend:** React, React Native  
+---
 
-## 📐 Çalışma Prensiplerim
+🚀 Hakkımda
+
+- ⚙️ Backend geliştirme ve API tasarımıyla ilgileniyorum.
+- 🏗️ Modüler, sürdürülebilir ve ölçeklenebilir yazılım mimarileri üzerine çalışıyorum.
+- 🐳 Docker ve container tabanlı altyapılar kullanıyorum.
+- 🐧 Linux ve self-hosted sistemlerle ilgileniyorum.
+- 📱 React Native ile mobil uygulamalar geliştiriyorum.
+- 🤖 Yapay zekâ destekli yazılım sistemleri ve geliştirici araçları üzerine projeler geliştiriyorum.
+- 🌱 Öğrendiklerimi gerçek projeler üzerinde uygulayarak ilerliyorum.
+
+---
+
+🛠️ Teknik Alanlar
+
+Backend & Altyapı
+
+- Python
+- FastAPI
+- Docker / Docker Compose
+- Linux
+
+Web & Mobil
+
+- React
+- React Native
+- Vite
+- Tailwind CSS
+
+Veri & Depolama
+
+- MMKV
+- AsyncStorage
+
+Araçlar & Platformlar
+
+- Git / GitHub
+- Docker
+- Cloudflare
+- n8n
+
+---
+
+📱 Yayınlanmış Projem
+
+💰 Birikim Hedefim
+
+Birikim Hedefim, kişisel birikimlerini ve finansal hedeflerini takip etmeyi kolaylaştırmak amacıyla geliştirdiğim ve Google Play'de yayınladığım mobil uygulamadır.
+
+Öne Çıkan Özellikler
+
+- 💱 167+ para birimi desteği
+- 🪙 Gram altın takibi
+- 🔎 Para birimi arama
+- 🌙 Koyu tema
+- 🔐 Yerel ve şifreli veri saklama
+- 🔄 Güncel döviz kurları
+- 🌍 İngilizce dil desteği
+
+Uygulamanın geliştirme, mimari, veri yönetimi, yayınlama ve sürekli geliştirme süreçlerini kendim yürütüyorum.
+
+📲 Google Play: "Birikim Hedefim" (https://play.google.com/store/apps/details?id=com.birikimhedefim)
+
+---
+
+📐 Geliştirme Yaklaşımım
+
+Yazılım geliştirirken önceliğim yalnızca çalışan kod yazmak değil, uzun vadede geliştirilebilir sistemler oluşturmak.
+
 - ✨ Temiz ve okunabilir kod
 - 🧱 Net sorumluluklara ayrılmış mimari
-- 📈 Ölçeklenebilirlik ve bakım kolaylığı
-- 🔄 Sürekli öğrenme ve geliştirme
+- 📦 Modüler yapı
+- 📈 Ölçeklenebilirlik
+- 🔐 Güvenlik ve gizlilik
+- 🧪 Test edilebilirlik
+- 🔄 Sürekli iyileştirme
 
-## 🚀 Hedef
-🎓 Öğrencilik dönemimde güçlü teknik temeller oluşturmak,  
-🔧 uzun vadede gerçek kullanıcıları olan, değer üreten yazılım ürünleri geliştirmek.
+Genellikle geliştirme sürecini şu şekilde ele alıyorum:
+
+Problem → Analiz → Mimari → Uygulama → Test → İyileştirme
+
+---
+
+🎯 Hedefim
+
+Öğrencilik dönemimde güçlü bir yazılım mühendisliği temeli oluşturmak ve zaman içerisinde gerçek kullanıcıların kullandığı, gerçek problemleri çözen ve sürdürülebilir yazılım ürünleri geliştirmek.
+
+«Sadece özellik geliştirmek değil, sistemler inşa etmek.»
